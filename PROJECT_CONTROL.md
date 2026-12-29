@@ -45,3 +45,64 @@ PROOF:
 - WABAA release ID 377794540, original tag yazhan-whatsapp-approved-batch-assistant-v3.0.1: upload job downloads-restore-wabaa-20261101-003 terminal FAILED ONLY at post-upload GitHub API call timeout; independent GitHub REST confirms two assets state=uploaded (installer 699034158; checksum 699034160), exact names/sizes preserved.
 - Central #312 downloads-verify-public-bytes-20261101-004 terminal COMPLETE exit=0: unauthenticated public HTTP fetched both installer and checksum files; Chat Cleaner installer SHA-256 6787fb92723be614863df1590d85d437c322773ca4216c6980e50a09453708f0; WABAA SHA-256 5bc840ae5c7f6ab68846e283b7810dcc824fdc6e966f9feb075b99cc7ee5ac6c; public checksum files byte-identical to retained originals; temporary test downloads cleaned.
 - GitHub main recursive tree verified 2026-11-01 with zero .github/workflows paths, two byte-identical archived workflow definitions in docs/legacy-github-actions.
+
+---
+
+## Phase 1 tidy — managing-file refresh (2026-12-29)
+
+> Appended by Razor during project-recovery Phase 1 tidy. Historical content
+> above is preserved as-is; this section is the current summary.
+
+### What it is
+- Yazhan Downloads: the public distribution repo that **holds all public
+  releases** of Yazhan Labs software (Bala, 2026-12-29). Repo #11 in the
+  recovery plan; public repo, binaries live as GitHub Release assets, not
+  in git history.
+
+### Has
+- `PROJECT_CONTROL.md` (this file), `PROJECT_MASTER.md` (historical),
+  `README.md`, `docs/` (per-release records). Current public releases:
+  WhatsApp Approved Batch Assistant v3.0.1 and v3.0.1-r4.1, Yazhan Chat
+  Cleaner v2.1.1–v2.1.6 (each with installer + checksum assets).
+
+### Status
+- Revive-as-is / foundation repo: already main-only and clean. As each
+  project is finished in recovery, its public release is published here and
+  the yazhan.net download links are posted from here.
+
+### Done
+- Original approved releases restored/preserved with verified provenance and
+  public-byte checks (see history above); local closeout done 2026-11-07.
+- 2026-12-29: the single branch tip bundled and verified (see
+  Housekeeping); `AGENTS.md` added with the always-update managing-file rule.
+
+### Pending & gates
+- Future releases only for finished + verified projects, with Bala's
+  approval per release; source teams own their builds and live acceptance.
+- Never overwrite/replace published release assets or tags in place;
+  publish a new versioned release with checksums instead.
+- Website (#9 yazhan-net) links must point at the verified current release
+  here; update this file and the website catalogue together on any release.
+
+### Activation
+- N/A — distribution only, no activation logic here. (Software listed here
+  is free except the WhatsApp assistant, whose activation is kept.)
+
+### Website
+- Infrastructure for yazhan.net: all website download links are posted from
+  releases in this repo. No site pages live here.
+
+### Build / run / test
+- No build/run/test: release-asset hosting + records only. Verify uploaded
+  asset name/size/checksum against the approved original before announcing.
+
+### Housekeeping
+- Branches before Phase 1: **1** (`main` only). No branches deleted; the
+  Phase 1 PR branch is retained after merge, so the count after merge is 2.
+- Bundle of ALL branch tips (verified, complete history, 1 head):
+  `~/workspace/project-recovery/bundles/Yazhan-Labs__yazhan-downloads-all-branches-2026-12-29.bundle`
+  (81,573 bytes).
+
+### Changelog
+- 2026-12-29 — Phase 1 tidy: bundle created/verified, this section appended,
+  `AGENTS.md` always-update rule added. No deletions, no release changes.
